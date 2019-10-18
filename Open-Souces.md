@@ -1,0 +1,26 @@
+Cite:
+
+Usage of GPS implentation in Android:
+XiaYiye5, 2018/11/03, CC 4.0 BY-SA, url:https://blog.csdn.net/xiayiye5/article/details/83686286
+
+Access of album and camera to program in Android:
+Modu_MrLiu, 2018/06/14, CC 4.0 BY-SA, url:https://blog.csdn.net/qq_20451879/article/details/80687916
+
+Android Google Maps Tutorial:
+Belal Khan, 2016/01/02, url: https://www.simplifiedcoding.net/android-google-maps-tutorial-google-maps-android-api/
+
+Firestore Tutorial：
+url: https://firebase.google.com/docs/firestore/quickstart?hl=zh-cn#secure_your_data
+url: https://firebase.google.com/docs/firestore/query-data/get-data
+url: https://firebase.google.com/docs/database/android/read-and-write
+url: https://www.youtube.com/watch?v=Mcsp59_2E7Ex
+
+
+Send Back reults though different acitivities:
+Douglas Iacovelli, 2017/01/13, url: https://medium.com/@douglas.iacovelli/android-send-result-back-through-multiple-activities-finished-or-not-4c2ba9e95112
+Google Developers, url: https://developer.android.com/training/basics/intents/result
+Stack Overflow: url: https://stackoverflow.com/questions/14785806/android-how-to-make-an-activity-return-results-to-the-activity-which-calls-it
+
+
+
+
