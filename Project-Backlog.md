@@ -7,16 +7,9 @@ Moods
 | Mood # | Description | Rationable | Story Point | Risk Level |
 |---|:-----:| -------- |:----------:|:---:|
 |*US 01.01.01*|As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.|for a user, it can track mood more easily, look for their details.|1|low|
-|US 01.02.01|As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.|Emoticons with colors are compatible with expressing emotions.|1|Risk Level: low|
-|US 01.03.01|As a participant, I want to view a given mood event and all its available details|All mood events should be trackable for any users, if the app has the mood event function. However, for individual, is it possible for a user to view a mood events of others without allowance? |1.5|Medium|
-
-
-
-US 01.04.01
-As a participant, I want to edit the details of a given mood event of mine.
-1.	Rationale: Sometimes users may have wrong input so they do want to edit their post. But for most blog apps now, few of them have edit function, if a user has the wrong post, they can just delete the post then reenter a new post. If a mood event can be edited, the history of mood is respectively harder to track. 
-2.	Story Point: 1
-3.	Risk Level: Medium
+|*US 01.02.01*|As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.|Emoticons with colors are compatible with expressing emotions.|1|low|
+|*US 01.03.01*|As a participant, I want to view a given mood event and all its available details|All mood events should be trackable for any users, if the app has the mood event function. However, for individual, is it possible for a user to view a mood events of others without allowance? |1.5|Medium|
+|*US 01.04.01*|As a participant, I want to edit the details of a given mood event of mine.|Sometimes users may have wrong input so they do want to edit their post. But for most blog apps now, few of them have edit function, if a user has the wrong post, they can just delete the post then reenter a new post. If a mood event can be edited, the history of mood is respectively harder to track. |1|Medium|
 US 01.05.01
 As a participant, I want to delete a given mood event of mine.
 
