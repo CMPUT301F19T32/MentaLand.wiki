@@ -1,9 +1,5 @@
-As a <Role>, I want to <Activity>, so that <Business Value>.
 
 `Story point scales from 1, based on "add mood without emoji, colour etc" function`
-Moods
-
-
 | Mood # | Requirements | Rationable | Story Point | Risk Level |
 |---|:-----:| :--------: |:----------:|:---:|
 | *US 01.01.01* |As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.|for a user, it can track mood more easily, look for their details.|1|low|
