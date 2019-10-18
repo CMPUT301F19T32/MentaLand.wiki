@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F19T32/MentaLand/blob/master/doc/storyboard.PNG)
+![](https://github.com/CMPUT301F19T32/MentaLand/blob/master/doc/storyboard%20.png)
