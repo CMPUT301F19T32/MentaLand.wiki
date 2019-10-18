@@ -4,7 +4,7 @@
    * [Product Backlog](https://github.com/CMPUT301F19T32/MentaLand/wiki/Project-Backlog)
    * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F19T32/MentaLand/wiki/UI-Mockups-and-Storyboard-Sequences)
    * [UML O-O Analysis](https://github.com/CMPUT301F19T32/MentaLand/wiki/UML)
-   * [Glossary and Information Sources]()
+   * [Glossary]()
 
  
 
