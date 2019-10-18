@@ -1,6 +1,5 @@
-Cite:
 
-Usage of GPS implentation in Android:
+Usage of GPS implementation in Android:
 XiaYiye5, 2018/11/03, CC 4.0 BY-SA, url:https://blog.csdn.net/xiayiye5/article/details/83686286
 
 Access of album and camera to program in Android:
