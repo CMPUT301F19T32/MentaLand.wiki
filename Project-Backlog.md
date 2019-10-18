@@ -3,10 +3,11 @@ As a <Role>, I want to <Activity>, so that <Business Value>.
 
 Moods
 US 01.01.01
-As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.
+---|---|---
+---|As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.|---
 
-1.	Rationale: for a user, it can track mood more easily, look for their details.
-2.	Story Point: 1
+1.	Rationale: for a user, it can track mood more easily, look for their details.|
+2.	Story Point: 1|
 3.	Risk Level: low
 
 US 01.02.01
@@ -26,13 +27,13 @@ As a participant, I want to view a given mood event and all its available detail
 
 US 01.04.01
 As a participant, I want to edit the details of a given mood event of mine.
-1.	Rationale: Sometimes users may have wrong input so they do want to edit their post. But for most blog apps now, few of them have edit function, if a user has wrong post, they can just delete the post then reenter a new post. If a mood event can be edited, the history of mood is respectively harder to track. 
+1.	Rationale: Sometimes users may have wrong input so they do want to edit their post. But for most blog apps now, few of them have edit function, if a user has the wrong post, they can just delete the post then reenter a new post. If a mood event can be edited, the history of mood is respectively harder to track. 
 2.	Story Point: 1
 3.	Risk Level: Medium
 US 01.05.01
 As a participant, I want to delete a given mood event of mine.
 
-1.	Rationale: You can add so you can delete. If mood event has been deleted, the mood itself should be also deleted.
+1.	Rationale: You can add so you can delete it. If a mood event has been deleted, the mood itself should be also deleted.
 2.	Story Point: 1
 3.	Risk Level: Low 
 
@@ -73,13 +74,13 @@ As a participant, I want to filter my mood history list to show only mood events
 Mood Following and Sharing
 US 05.01.01
 As a participant, I want to ask another participant to follow their most recent mood event.
-1. Rationale: Ask a permission for knowing about most recent situation of other users 
+1. Rationale: Ask permission for knowing about the most recent situation of other users 
 2. Story Point: 4
 3. Risk Level: Medium 
 
 US 05.02.01
 As a participant, I want to grant another participant permission to follow my most recent mood event.
-1. Rationale: Share most recent mood with other users
+1. Rationale: Share the most recent mood with other users
 2. Story Point: 4
 3. Risk Level: Medium
 
