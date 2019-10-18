@@ -2,7 +2,7 @@
 
 * [Product Backlog]()
 * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F19T32/MentaLand/blob/master/doc/storyboard.PNG)
-* [UML O-O Analysis]()
+* [UML O-O Analysis](https://github.com/CMPUT301F19T32/MentaLand/blob/master/doc/umlV1.png)
 * [Glossary and Information Sources]()
 
 
