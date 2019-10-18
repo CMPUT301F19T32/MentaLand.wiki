@@ -1,6 +1,6 @@
-# [Home] (https://github.com/CMPUT301F19T32/MentaLand/wiki)
+# [Home](https://github.com/CMPUT301F19T32/MentaLand/wiki)
 
-## [Introduction] ()
+## [Introduction]()
 
 
 
