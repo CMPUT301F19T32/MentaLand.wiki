@@ -9,7 +9,7 @@ Android Google Maps Tutorial:
 Belal Khan, 2016/01/02, url: https://www.simplifiedcoding.net/android-google-maps-tutorial-google-maps-android-api/
 
 Firestore Tutorial：
-url: https://firebase.google.com/docs/firestore/quickstart?hl=zh-cn#secure_your_data
+url: https://firebase.google.com/docs/firestore/quickstart?hl=zh-cn#secure_your_data <\br>
 url: https://firebase.google.com/docs/firestore/query-data/get-data
 url: https://firebase.google.com/docs/database/android/read-and-write
 url: https://www.youtube.com/watch?v=Mcsp59_2E7Ex
