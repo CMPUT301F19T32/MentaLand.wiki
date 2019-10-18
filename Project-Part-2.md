@@ -1,9 +1,11 @@
 # Project Part 2
 
-* [Product Backlog]()
-* [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F19T32/MentaLand/blob/master/doc/storyboard.PNG)
-* [UML O-O Analysis](https://github.com/CMPUT301F19T32/MentaLand/blob/master/doc/umlV1.png)
-* [Glossary and Information Sources]()
+* [Product Backlog](https://github.com/CMPUT301F19T32/MentaLand/wiki/Project-Backlog)
+* [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F19T32/MentaLand/wiki/UI-Mockups-and-Storyboard-Sequences)
+* [UML O-O Analysis](https://github.com/CMPUT301F19T32/MentaLand/wiki/UML)
+* [Glossary](https://github.com/CMPUT301F19T32/MentaLand/wiki/Glossary)
+* [Open Sources]()
+
 
 
 
