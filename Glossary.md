@@ -1,4 +1,4 @@
-# User 
+User 
 The person who use this App
 
 User Name
@@ -21,6 +21,7 @@ User can select emojis to represent his current mood, all emoji belong to 4 emot
 
 Reason
 Explain about why the user feel this way.
+
 
 Graph Reason
 The user can select a picture when user is writing reason.
