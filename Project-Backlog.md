@@ -1,6 +1,6 @@
 As a <Role>, I want to <Activity>, so that <Business Value>.
 
-
+`Story point scales from 1, based on "add mood without emoji, colour etc" function`
 Moods
 
 
