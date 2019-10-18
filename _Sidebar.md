@@ -1,4 +1,4 @@
-* # [MentaLand-wiki]()
+* # [MentaLand-Wiki]()
  * [Project Introduction](https://github.com/CMPUT301F19T32/MentaLand/wiki/Project-Description)
  * [Project Part 2](https://github.com/CMPUT301F19T32/MentaLand/wiki/Project-Part-2)
    * [Product Backlog](https://github.com/CMPUT301F19T32/MentaLand/wiki/Project-Backlog)
