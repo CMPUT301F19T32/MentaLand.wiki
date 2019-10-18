@@ -1,5 +1,6 @@
 User 
 The person who use this App
+
 User Name
 A unique string ID that can distinguish users.
 Followed 
