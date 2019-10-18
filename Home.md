@@ -8,14 +8,6 @@ Welcome to the MentaLand wiki!
 
 
 
-# Project Content 
-
-
-
-
-# Group Record
-
-
 
 
 
