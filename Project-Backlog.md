@@ -1,7 +1,7 @@
 
 `Story point scales from 1, based on "add mood without emoji, colour etc" function`
 
-| Mood # | Requirements | Rationable | Story Point | Risk Level |
+| Mood # | Requirements | Rationable | Story Point | Risk Level | finish|
 |---|:-----:| :--------: |:----------:|:---:|:---:|
 | *US 01.01.01* |As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.| for a user, it can track mood more easily, look for their details.|2|low| |
 | *US 01.02.01* |As a participant, I want consistent emotions and colours to depict and distinguish the emotional states in any view.|Emotions with colours are compatible with expressing emotions.|2|medium|
