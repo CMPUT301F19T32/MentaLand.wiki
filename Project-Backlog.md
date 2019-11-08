@@ -2,8 +2,8 @@
 `Story point scales from 1, based on "add mood without emoji, colour etc" function`
 
 | Mood # | Requirements | Rationable | Story Point | Risk Level |
-|---|:-----:| :--------: |:----------:|:---:|
-| *US 01.01.01* |As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.| for a user, it can track mood more easily, look for their details.|2|low|
+|---|:-----:| :--------: |:----------:|:---:| :---: |
+| *US 01.01.01* |As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.| for a user, it can track mood more easily, look for their details.|2|low| *finish* |
 | *US 01.02.01* |As a participant, I want consistent emotions and colours to depict and distinguish the emotional states in any view.|Emotions with colours are compatible with expressing emotions.|2|medium|
 | *US 01.03.01* |As a participant, I want to view a given mood event and all its available details|All mood events should be trackable for any users if the app has the mood event function. However, for individuals, is it possible for a user to view the mood events of others without allowance? |1|low|
 | *US 01.04.01* |As a participant, I want to edit the details of a given mood event of mine.|Sometimes users may have wrong input so they do want to edit their post. But for most blog apps now, few of them have edit function, if a user has the wrong post, they can just delete the post then reenter a new post. If a mood event can be edited, the history of mood is respectively harder to track. |1|low|
@@ -25,4 +25,4 @@
 | *US 06.01.01* |As a participant, I want to optionally attach my current location to a mood event.|show and recall event location more precisely.|3|medium|
 | *US 06.02.01* |As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).|Track users’ own moods (if the mood is marked by location) by locations |3|Medium| 
 | *US 06.03.01* |As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).|Track own friends’ moods by locations, distinguishing different friends by their user names.|3|Medium|
-| *finish* |
+
