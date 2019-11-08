@@ -6,7 +6,6 @@
    * [UML O-O Analysis](https://github.com/CMPUT301F19T32/MentaLand/wiki/UML)
    * [Glossary](https://github.com/CMPUT301F19T32/MentaLand/wiki/Glossary)
    * [Reference](https://github.com/CMPUT301F19T32/MentaLand/wiki/Open-Souces)
-
  * [Project Part 3](https://github.com/CMPUT301F19T32/MentaLand/wiki/Project-Part-2)
    * [Main code](https://github.com/CMPUT301F19T32/MentaLand/tree/master/code)
    * [Product Backlog](https://github.com/CMPUT301F19T32/MentaLand/wiki/Project-Backlog)
