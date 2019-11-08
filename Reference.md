@@ -17,12 +17,15 @@ url: https://firebase.google.com/docs/firestore/quickstart?hl=zh-cn#secure_your_
 url: https://firebase.google.com/docs/firestore/query-data/get-data<br />
 url: https://firebase.google.com/docs/database/android/read-and-write<br />
 url: https://www.youtube.com/watch?v=Mcsp59_2E7Ex<br />
+url: https://www.51tfb.com/display.php?id=19269
+url: https://www.51miz.com/sucai/718972.html
 
 
 Send Back reults though different acitivities:
 Douglas Iacovelli, 2017/01/13, url: https://medium.com/@douglas.iacovelli/android-send-result-back-through-multiple-activities-finished-or-not-4c2ba9e95112<br />
 Google Developers, url: https://developer.android.com/training/basics/intents/result<br />
 Stack Overflow: url: https://stackoverflow.com/questions/14785806/android-how-to-make-an-activity-return-results-to-the-activity-which-calls-it
+
 
 
 
