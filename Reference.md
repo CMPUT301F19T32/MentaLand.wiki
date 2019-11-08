@@ -8,6 +8,8 @@ Modu_MrLiu, 2018/06/14, CC 4.0 BY-SA, url:https://blog.csdn.net/qq_20451879/arti
 Android Google Maps Tutorial:
 Belal Khan, 2016/01/02, url: https://www.simplifiedcoding.net/android-google-maps-tutorial-google-maps-android-api/<br />
 
+url:https://www.codota.com/code/java/methods/android.location.Address/getLocality
+
 CodingWithMitch, 2018/09/19, url: https://www.youtube.com/watch?v=lBW58tPLn-A&list=PLgCYzUzKIBE-SZUrVOsbYMzH7tPigT3gi&index=3
 
 Firestore Tutorial：
