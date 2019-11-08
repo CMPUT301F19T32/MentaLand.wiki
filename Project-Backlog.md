@@ -20,9 +20,9 @@
 | **Mood Following and Sharing** | * | * | * | * |
 | *US 05.01.01* |As a participant, I want to ask another participant to follow their most recent mood event.|Ask permission for knowing about the most recent situation of other users |5|high| down |
 | *US 05.02.01* |As a participant, I want to grant another participant permission to follow my most recent mood event.|Share the most recent mood with other users|5|high| down |
-| *US 05.03.01* |As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).|Track all friends’ most recent moods easily.|4|Medium| down |
+| *US 05.03.01* |As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).|Track all friends’ most recent moods easily.|5|Medium| down |
 | **Geolocation and Maps** | * | * | * | * | down |
-| *US 06.01.01* |As a participant, I want to optionally attach my current location to a mood event.|show and recall event location more precisely.|3|medium| down |
-| *US 06.02.01* |As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).|Track users’ own moods (if the mood is marked by location) by locations |3|Medium| down |
-| *US 06.03.01* |As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).|Track own friends’ moods by locations, distinguishing different friends by their user names.|3|Medium| down |
+| *US 06.01.01* |As a participant, I want to optionally attach my current location to a mood event.|show and recall event location more precisely.|4|High| Almost Down, but only work for API 29 |
+| *US 06.02.01* |As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).|Track users’ own moods (if the mood is marked by location) by locations |4|Medium| down |
+| *US 06.03.01* |As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).|Track own friends’ moods by locations, distinguishing different friends by their user names.|4|Medium| down |
 
