@@ -19,7 +19,7 @@
    * [Main code](https://github.com/CMPUT301F19T32/MentaLand/tree/master/code/Part%204)
    * [Product Backlog](https://github.com/CMPUT301F19T32/MentaLand/wiki/Project-Backlog)
    * [Storyboard (Download to see details)](https://github.com/CMPUT301F19T32/MentaLand/blob/master/doc/storyboard_final.pdf)
-   * [UML](https://github.com/CMPUT301F19T32/MentaLand/blob/master/doc/finalUML.png)
+   * [UML](https://github.com/CMPUT301F19T32/MentaLand/blob/master/doc/p4uml.png)
    * [Glossary](https://github.com/CMPUT301F19T32/MentaLand/wiki/Glossary)
    * [Open Sources](https://github.com/CMPUT301F19T32/MentaLand/wiki/Open-Souces)
 
