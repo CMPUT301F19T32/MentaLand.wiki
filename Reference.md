@@ -37,7 +37,9 @@ https://enjoynet.co.jp/free_snsicon/nanasekurumi2/
 Firebase Storage:
 https://firebase.google.com/docs/storage/android/upload-files
 
-
+Handle 3 words limit:
+The idea is got from 
+https://stackoverflow.com/questions/28823898/android-how-to-set-maximum-word-limit-on-edittext
 
 
 
