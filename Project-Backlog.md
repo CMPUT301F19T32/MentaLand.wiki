@@ -10,7 +10,7 @@
 | *US 01.05.01* |As a participant, I want to delete a given mood event of mine.|You can add so you can delete it. If a mood event has been deleted, the mood itself should be also deleted.|1|low| complete |
 |**Other Mood Details**| * | * | * | *|
 | *US 02.01.01* |As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).|Same requirement as 01.01.01, but word limit for this story.|1|low| partially complete, only work for 20 characters limit|
-| *US 02.02.01* |As a participant, I want to express the reason why for a mood event using a photograph.|Photograph is a good explanation for reason of a mood. Add in the optional reason.|3|high| incomplete |
+| *US 02.02.01* |As a participant, I want to express the reason why for a mood event using a photograph.|Photograph is a good explanation for reason of a mood. Add in the optional reason.|3|high| complete |
 | *US 02.03.01* |As a participant, I want to specify the social situation for a mood event to be one of alone, with one other person, with two to several people, or with a crowd.|help users to identify different situations, but not only these cases, but we can also have a case that being with your mom or boyfriend and so on. It is hard to specify many situations. |3|medium| complete |
 | **Profile** | * | * | * | * |
 | *US 03.01.01* |As a user, I want a profile with a unique username.|Distinguish people in apps, keep for identities.|6|high| complete |
@@ -22,7 +22,7 @@
 | *US 05.02.01* |As a participant, I want to grant another participant permission to follow my most recent mood event.|Share the most recent mood with other users|5|high| complete |
 | *US 05.03.01* |As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).|Track all friends’ most recent moods easily.|5|Medium| complete |
 | **Geolocation and Maps** | * | * | * | * | complete |
-| *US 06.01.01* |As a participant, I want to optionally attach my current location to a mood event.|show and recall event location more precisely.|4|High| Almost Down, but only work for API 29 |
+| *US 06.01.01* |As a participant, I want to optionally attach my current location to a mood event.|show and recall event location more precisely.|4|High| complete |
 | *US 06.02.01* |As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).|Track users’ own moods (if the mood is marked by location) by locations |4|Medium| complete |
 | *US 06.03.01* |As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).|Track own friends’ moods by locations, distinguishing different friends by their user names.|4|Medium| complete |
 
