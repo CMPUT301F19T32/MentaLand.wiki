@@ -34,7 +34,8 @@ https://enjoynet.co.jp/free_snsicon/nanasekurumi1/
 
 https://enjoynet.co.jp/free_snsicon/nanasekurumi2/
 
-
+Firebase Storage:
+https://firebase.google.com/docs/storage/android/upload-files
 
 
 
